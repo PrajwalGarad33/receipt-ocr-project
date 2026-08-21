@@ -1,0 +1,52 @@
+{
+  "image": "test_custom_receipt.jpg",
+  "company": "No company found",
+  "date": "01/01/2018",
+  "address": "1234 Lorem Ipsum, Dolor",
+  "items_found": true,
+  "items": [
+    {
+      "item": "Lorem",
+      "quantity": "1",
+      "price": "6.50",
+      "amount": "6.50"
+    },
+    {
+      "item": "Ipsum",
+      "quantity": "1",
+      "price": "7.50",
+      "amount": "7.50"
+    },
+    {
+      "item": "Dolor Sit",
+      "quantity": "1",
+      "price": "48.00",
+      "amount": "48.00"
+    },
+    {
+      "item": "Amet",
+      "quantity": "1",
+      "price": "9.30",
+      "amount": "9.30"
+    },
+    {
+      "item": "Consectetur",
+      "quantity": "1",
+      "price": "11.90",
+      "amount": "11.90"
+    },
+    {
+      "item": "Adipiscing Elit",
+      "quantity": "1",
+      "price": "1.20",
+      "amount": "1.20"
+    },
+    {
+      "item": "Sed Do",
+      "quantity": "1",
+      "price": "0.40",
+      "amount": "0.40"
+    }
+  ],
+  "total": "84.80"
+}

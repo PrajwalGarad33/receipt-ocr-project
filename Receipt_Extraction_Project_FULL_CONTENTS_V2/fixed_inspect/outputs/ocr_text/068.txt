@@ -1,0 +1,35 @@
+| Z18O1dit |
+
+SYARIKAT PERNIAGAAN GIN KEE
+(81109-A)
+NO 290, JALAN AIR PANAS,
+SETAPAK,
+53200, KUALA LUMPUR.
+TEL : 03-40210276
+GST ID : 000750673920
+SIMPLIFIED TAX INVOICE
+
+CASH a oo
+Doc No. - CS00012465 Date: 29/12/2017
+Cashier USER Time: 15:32:00
+Salesperson Ref. :
+item ty, S/Price Amount Tax_
+3015 1 10.60 1060 SR
+GA WIRE RM10
+—— TotalQty) 1 10.60
+Total Sales (Excluding GST) : 10.00
+Discount : 0.00
+Total GST ; 0.60
+Rounding ; 0.00
+Total Sales (inclusive of GST) : 10.60
+CASH : 10.60
+Change : 0.00
+GSTSUMMARY |
+TaxCode % Amt(RM) Tax(RM)
+SR 6 10.00 0.60
+Total : 10.00 0.60 L
+
+GOODS SOLD ARE NOT RETURNABLE, THANK YOU
+
+ee
+

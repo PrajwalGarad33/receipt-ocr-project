@@ -1,0 +1,16 @@
+{
+  "image": "001.jpg",
+  "company": "OJC MARKETING SDN BHD",
+  "date": "02/01/2019",
+  "address": "NO 2 & 4, JALAN BAYU 4, BANDAR SERI ALAM, 81750 MASAI, JOHOR",
+  "items_found": true,
+  "items": [
+    {
+      "item": "KINGS SAFETY ‘POO4",
+      "quantity": "1",
+      "price": "170.00",
+      "amount": "170.00"
+    }
+  ],
+  "total": "170.00"
+}
