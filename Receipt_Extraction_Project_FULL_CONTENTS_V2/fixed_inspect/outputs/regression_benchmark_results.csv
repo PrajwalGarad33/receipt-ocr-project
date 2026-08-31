@@ -1,0 +1,7 @@
+Model,Dataset,Hyperparameters,Scaling,MAE (RM),RMSE (RM),R2 Score
+Previous Orange RF Baseline,Item Raw,100 trees,None,106.858,375.928,0.326
+Random Forest (Item-level),Item Cleaned,100 trees,None,59.767,119.769,-0.0195
+Best KNN Regressor (Item-level),Item Cleaned,"K=15, uniform",StandardScaler,61.272,110.576,0.131
+Random Forest (Receipt-level),Receipt Agg,100 trees,None,48.014,102.922,0.1517
+Best KNN Regressor (Receipt-level),Receipt Agg,"K=3, uniform",StandardScaler,47.965,100.253,0.1951
+"KNN Regressor (K=5, distance)",Receipt Agg,"K=5, distance",StandardScaler,45.32,102.337,0.1613

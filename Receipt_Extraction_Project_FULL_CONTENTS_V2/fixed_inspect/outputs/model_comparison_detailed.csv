@@ -1,0 +1,10 @@
+Model Name,Family,Dataset,K / Params,Scaling,MAE,RMSE,R2
+Previous Orange RF Baseline,Random Forest,Item Data (Raw),100 trees,None,106.858,375.928,0.326
+Random Forest (Item-level),Random Forest,Item-Level Cleaned,100 trees,None,59.767,119.769,-0.0195
+"KNN Regressor (K=5, uniform)",KNN,Item-Level Cleaned,K=5,StandardScaler,63.792,115.898,0.0453
+"KNN Regressor (K=15, uniform - Best Item)",KNN,Item-Level Cleaned,K=15,StandardScaler,61.272,110.576,0.131
+"KNN Regressor (K=25, uniform)",KNN,Item-Level Cleaned,K=25,StandardScaler,60.985,110.667,0.1295
+Random Forest (Receipt-level),Random Forest,Receipt Aggregated,100 trees,None,48.014,102.922,0.1517
+"KNN Regressor (K=3, uniform - Best Rec)",KNN,Receipt Aggregated,K=3,StandardScaler,47.965,100.253,0.1951
+"KNN Regressor (K=5, distance)",KNN,Receipt Aggregated,K=5,StandardScaler,45.32,102.337,0.1613
+"KNN Regressor (K=11, distance)",KNN,Receipt Aggregated,K=11,StandardScaler,44.78,101.731,0.1712

@@ -1,0 +1,5 @@
+Classifier Model,Dataset,Parameters,Accuracy (%),Weighted F1,Macro F1
+Random Forest Classifier,Receipt Agg,100 trees,68.86,0.6898,0.6708
+"KNN Classifier (K=5, uniform)",Receipt Agg,"K=5, uniform",64.37,0.6377,0.5981
+"KNN Classifier (K=9, distance)",Receipt Agg,"K=9, distance",71.26,0.7101,0.6883
+"Best KNN Classifier (K=20, Manhattan)",Receipt Agg,"K=20, Manhattan",71.56,0.7119,0.6891

@@ -1,0 +1,101 @@
+{
+  "merchant": {
+    "name": "Lorem 6.50",
+    "address": "1234 Lorem Ipsum, Dolor",
+    "phone": "Tel: 123-456-7890",
+    "tax_id": null,
+    "website": null,
+    "email": null,
+    "confidence": 0.8
+  },
+  "receipt": {
+    "receipt_number": "EIPT",
+    "date": "01/01/2018",
+    "time": "10:35",
+    "confidence": 0.98
+  },
+  "currency": {
+    "symbol": "$",
+    "code": "USD",
+    "name": "US Dollar",
+    "confidence": "medium",
+    "score": 0.62
+  },
+  "items": [
+    {
+      "name": "Lorem",
+      "quantity": 1,
+      "unit_price": 6.5,
+      "total_price": 6.5,
+      "tax": null,
+      "confidence": 0.88
+    },
+    {
+      "name": "Dolor Sit",
+      "quantity": 1,
+      "unit_price": 48.0,
+      "total_price": 48.0,
+      "tax": null,
+      "confidence": 0.88
+    },
+    {
+      "name": "Amet",
+      "quantity": 1,
+      "unit_price": 9.3,
+      "total_price": 9.3,
+      "tax": null,
+      "confidence": 0.88
+    },
+    {
+      "name": "Consectetur",
+      "quantity": 1,
+      "unit_price": 11.9,
+      "total_price": 11.9,
+      "tax": null,
+      "confidence": 0.88
+    },
+    {
+      "name": "Adipiscing Elit",
+      "quantity": 1,
+      "unit_price": 1.2,
+      "total_price": 1.2,
+      "tax": null,
+      "confidence": 0.88
+    },
+    {
+      "name": "Sed Do",
+      "quantity": 1,
+      "unit_price": 0.4,
+      "total_price": 0.4,
+      "tax": null,
+      "confidence": 0.88
+    }
+  ],
+  "summary": {
+    "subtotal": 76.8,
+    "discount": null,
+    "tax": 8.0,
+    "service_charge": null,
+    "tip": null,
+    "other_charges": null,
+    "grand_total": 84.8,
+    "amount_paid": null,
+    "change": 80.0
+  },
+  "validation": {
+    "is_valid": false,
+    "warnings": [
+      "Total mismatch: Extracted grand total (84.8) != calculated summary (85.3)"
+    ],
+    "reconciliation_delta": 0.5,
+    "calculated_items_sum": 77.3,
+    "calculated_expected_total": 85.3
+  },
+  "overall_confidence": 0.88,
+  "backend_knn": {
+    "success": true,
+    "predicted_total": 99.75,
+    "formatted_total": "99.75",
+    "predicted_spending_tier": "Medium (RM25-100)"
+  }
+}

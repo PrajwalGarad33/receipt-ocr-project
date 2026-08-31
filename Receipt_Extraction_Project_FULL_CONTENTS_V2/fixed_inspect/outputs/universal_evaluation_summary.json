@@ -1,0 +1,13 @@
+{
+  "records_evaluated": 967,
+  "company_accuracy": 68.98,
+  "date_accuracy": 72.8,
+  "address_accuracy": 51.5,
+  "total_accuracy": 66.39,
+  "currency_accuracy": 85.73,
+  "item_name_accuracy": 70.34,
+  "item_quantity_accuracy": 69.45,
+  "item_price_accuracy": 66.43,
+  "complete_record_accuracy": 22.96,
+  "overall_field_accuracy": 69.08
+}

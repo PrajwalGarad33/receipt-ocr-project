@@ -1,0 +1,6 @@
+Model,Type,MAE (RM),RMSE (RM),R2,Acc/F1
+Previous Orange RF Baseline,Regression,106.858,375.928,0.326,N/A
+Random Forest Regressor,Regression,48.014,102.922,0.1517,N/A
+Best KNN Regressor (K=3),Regression,47.965,100.253,0.1951,N/A
+Random Forest Classifier,Classification,N/A,N/A,N/A,68.86% / 0.6898
+Best KNN Classifier (K=20),Classification,N/A,N/A,N/A,71.56% / 0.7119
